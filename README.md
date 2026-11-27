@@ -1,5 +1,7 @@
 # ESP32 LED-Strips Control — Sternwarte Höfingen
 
+The Source-Code and all the other details are located here: https://github.com/hagen-gloetter/ESP32-LED-Strips-Control
+
 > **[Deutsch](#deutsch)** · **[English](#english)**
 
 ---
